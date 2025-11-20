@@ -1,0 +1,124 @@
+1  ls
+    2  cd documents
+    3  cd documents
+    4  ls
+    5  cd ..
+    6  anocop
+    7  cjcalcu
+    8  cj calcu
+    9  mkdir cj
+   10  ls
+   11  ls
+   12  cd
+   13  ls
+   14  mkdir anocop
+   15  rm
+   16  touch
+   17  touch
+   18  touch.readme.md
+   19  touch readme.md
+   20  touch readme.md
+   21  start readme.md
+   22  GIT INIT
+   23  CD
+   24  LS
+   25  CD
+   26  LS
+   27  ls -al
+   28  cd document
+   29  ls
+   30  cd
+   31  cd documents
+   32   cd anocop
+   33  cd
+   34  cd doucments
+   35  ls
+   36  ls -al
+   37  cd documents
+   38  ls -al
+   39  cd anocop
+   40  ls -al
+   41  ls- al
+   42  ls-al
+   43  ls - al
+   44  lsal
+   45  ls al
+   46  ls
+   47  ls - al
+   48  ls
+   49  mkdir anocop
+   50  mkdir cop
+   51  ls -al
+   52  cd documrnts
+   53  cd documents
+   54  mkdir cop
+   55  cd cop
+   56  git init
+   57  git status
+   58  git commit -m "first meeeasgee"
+   59  git config,
+   60  git config --globaluser.email"cristianjayreboton@gmail.com
+ git commit -m " hi im cop
+   61  git status
+   62  start readme.md
+   63  git init
+   64   git status
+   65   git add
+   66  git status
+   67  cd .git
+   68  ls -al
+   69  cd ..
+   70  ls readme.md
+   71   git status
+   72   git add
+   73   git commit -m
+   74  git commit -cop
+   75  git commit -m "first commit"
+   76  git config --global user.name "cop"
+   77   git config --global user.email cristianjayrebotonanocop@gmail.com
+   78  git config --global user.email "cristianjayrebotonanocop@gmail.com"
+   79  config --global user.email
+   80  git config --global user.email cj.anocop@olivarezcollege.edu.ph
+   81  config --global user.email
+   82  git config--global user .email "cristianjayrebotonanocop@gmail.com"
+   83  git config --user.email "cristianjayrebotonanocop@gmail.com"
+   84  git config --global user.email "cristianjayrebotonanocop@gmail.com"
+   85  git config --global user.email
+   86  git commit -m "first commit"
+   87  git statatus
+   88  git branch
+   89  git branch  -M main
+   90  git remote add origin https:/github.com/cristianreboton/anocop.git
+   91  git push - u origin https:/github.com/cristianreboton/anocop.git
+   92  git push - u origin main
+   93  git status
+   94  git init
+   95  git status
+   96  git add .
+   97  git status
+   98  git commit -m
+   99  git commit -m "first message"
+  100  git init
+  101  git status
+  102  ls
+  103  touch readme.md
+  104  ls
+  105  start readme.md
+  106  git commit -m "first commit"
+  107  git add .
+  108  git status
+  109  git commit -m "first commit"
+  110  git push
+  111  git clone https://github.com/cristianjayrebotonanocop-spec/cop.git
+  112  cd cop
+  113  ls
+  114  git add .
+  115  git status
+  116  touch readme.md
+  117  start readme.md
+  118  git status
+  119  git add .
+  120  git status
+  121  git commit -m "first commit"
+  122  git push
+  123  history
